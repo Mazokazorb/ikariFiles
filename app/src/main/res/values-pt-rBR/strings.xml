@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IkariFiles</string>
+    <string name="ftp_notif_channel">Servidor FTP</string>
+    <string name="ftp_notif_running">Servidor FTP ativo em %1$s</string>
+    <string name="ftp_notif_stop">Parar</string>
+</resources>

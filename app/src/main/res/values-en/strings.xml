@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IkariFiles</string>
+    <string name="ftp_notif_channel">FTP Server</string>
+    <string name="ftp_notif_running">FTP Server running at %1$s</string>
+    <string name="ftp_notif_stop">Stop</string>
+    <string name="widget_ftp_toggle_desc">Toggle FTP server with green LED indicator</string>
+    <string name="widget_ftp_status_desc">FTP status, IP:port address, and shortcut to Host</string>
+    <string name="widget_storage_desc">Free space and quick shortcuts (Files, Clean, FTP)</string>
+    <string name="widget_music_desc">Mini music player with previous, play/pause, and next</string>
+    <string name="widget_ftp_status_default_title">FTP Host • Off</string>
+    <string name="widget_ftp_status_default_sub">Tap the icon to turn on</string>
+    <string name="widget_action_open">Open</string>
+    <string name="widget_ftp_toggle_default">FTP OFF</string>
+    <string name="widget_music_default_title">IkariFiles Music</string>
+    <string name="widget_music_default_sub">Tap to open player</string>
+    <string name="widget_storage_default_title">Internal Storage</string>
+    <string name="widget_storage_default_free">— free</string>
+    <string name="widget_shortcut_files">Files</string>
+    <string name="widget_shortcut_clean">Clean Cache</string>
+    <string name="widget_shortcut_ftp">FTP Host</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.IkariFiles" parent="android:Theme.Material.NoActionBar" />
+    <style name="Theme.IkariFiles.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#0D1519</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.IkariFiles</item>
+    </style>
+</resources>
